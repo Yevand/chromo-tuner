@@ -1,0 +1,13 @@
+[alias]
+watcher = "watch -x run"
+tester = "test"
+fixer = "clippy --fix --allow-dirty"
+debugger = "run --example" 
+defender = "check -- -D warnings"
+formatter = "fmt"
+cleaner = "machete"
+bencher = "bench --all-features"
+releaser = "build --release"
+runner = "run --release"
+docs = "doc --open"
+sonar = ["run", "--", "sh", "./sonar-qube-scan.sh"]

@@ -1,0 +1,6 @@
+projectKey=chromatic-tuner
+serverUrl=http://localhost:9000
+serverVersion=26.2.0.119303
+dashboardUrl=http://localhost:9000/dashboard?id=chromatic-tuner
+ceTaskId=8dc80de9-7ee7-46ca-95f3-c1be8835c2e1
+ceTaskUrl=http://localhost:9000/api/ce/task?id=8dc80de9-7ee7-46ca-95f3-c1be8835c2e1

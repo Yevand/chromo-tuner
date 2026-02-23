@@ -1,0 +1,5 @@
+[tasks.sonar]
+description = "Runs the SonarQube scanner script"
+script = [
+    "sh ./sonar-qube-scan.sh"
+]
